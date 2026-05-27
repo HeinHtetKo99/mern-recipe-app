@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Env and secrets
+!.env.example
+
+# Build
+dist/
+dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea
+!.vscode/extensions.json
+config.bat
